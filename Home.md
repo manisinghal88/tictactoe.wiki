@@ -1,1 +1,1 @@
-Welcome to the tictactoe wiki! :x:
+Welcome to the tictactoe wiki! 
